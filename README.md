@@ -26,8 +26,10 @@ data folder. It is also the example of a plugin in **Python** that does somethin
 
 ## Try it
 
+Needs the plugin tools next to this folder: `git clone https://github.com/bob9/fpv-race-pits-plugins ../fpv-race-pits-plugins`.
+
 ```sh
-python3 scripts/devhost.py plugins/race-log --race --action summary
+python3 ../fpv-race-pits-plugins/scripts/devhost.py . --race --action summary
 ```
 
 ## Changes
